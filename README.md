@@ -1,8 +1,6 @@
 # CIS Oracle Cloud Infrastructure Foundations Benchmark v3.0.0
 
-This InSpec Profile was created to facilitate testing and auditing of `CIS Oracle Cloud Infrastructure Foundations Benchmark v3.0.0`
-infrastructure and applications when validating compliancy with [Center for Internet Security (CIS) Benchmark](https://www.cisecurity.org/cis-benchmarks)
-requirements.
+This InSpec profile contains tests mapped to the [CIS Oracle Cloud Infrastructure Foundations Benchmark v3.0.0](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 - Profile Version: **3.0.0**
 - Benchmark Date: **05 Nov 2025**
@@ -11,13 +9,7 @@ requirements.
 This profile was developed to reduce the time it takes to perform a security checks based upon the
 CIS Benchmark Guidance from the Center for Internet Security (CIS).
 
-The results of a profile run will provide information needed to support an Authority to Operate (ATO)
-decision for the applicable technology.
-
-The CIS Oracle Cloud Infrastructure Foundations Benchmark v3.0.0 CIS Profile uses the [InSpec](https://github.com/inspec/inspec)
-open-source compliance validation language to support automation of the required compliance, security
-and policy testing for Assessment and Authorization (A&A) and Authority to Operate (ATO) decisions
-and Continuous Authority to Operate (cATO) processes.
+The CIS Oracle Cloud Infrastructure Foundations Benchmark v3.0.0 profile uses the [InSpec](https://github.com/inspec/inspec) open-source language to automate the security and policy tests described by the benchmark.
 
 Table of Contents
 =================
@@ -47,8 +39,7 @@ and align to the [National Institute of Standards and Technology](https://www.ni
 [Special Publication (SP) 800-53](https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search#!/800-53)
 Security Controls, [DoD Control Correlation Identifier](https://public.cyber.mil/stigs/cci/) and related standards.
 
-The CIS Oracle Cloud Infrastructure Foundations Benchmark v3.0.0 CIS profile checks were developed to provide technical implementation
-validation to the defined DoD requirements, the guidance can provide insight for any organizations wishing
+The CIS Oracle Cloud Infrastructure Foundations Benchmark v3.0.0 CIS profile checks were developed to express the benchmark guidance as code, the guidance can provide insight for any organizations wishing
 to enhance their security posture and can be tailored easily for use in your organization.
 
 ## Requirements
